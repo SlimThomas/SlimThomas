@@ -1,57 +1,48 @@
 <div align="center">
-  <img height="200" src="https://github.com/SlimThomas/SlimThomas/blob/main/Me%20Programming.png?raw=true"  />
+  <img height="200" src="https://github.com/SlimThomas/SlimThomas/blob/main/Me%20Programming.png?raw=true" alt="Thomas programming" />
 </div>
 
-###
+<h1 align="center">Thomas Mangor Nielsen</h1>
+<p align="center"><b>Software Developer · Denmark</b></p>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/thomas-mangor-nielsen-4836982b1/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
   </a>
 </div>
 
-###
+---
 
-<h1 align="center">⭐Thomas⭐</h1>
+### About me
 
-###
+I'm a 25-year-old software developer, educated as a Datamatiker (AP Degree in Computer Science) from Zealand.
+I enjoy turning ideas into solid, maintainable software that solves real problems for the people using it, from the first sketch to production.
 
-<h3 align="left">👋 Hi there!<br>I’m a 24-year-old developer with a positive mindset and a passion for learning new things.<br>I enjoy collaborating with others, solving challenges, and building projects that make a difference.<br>When I’m not coding, you’ll probably find me playing golf, gaming, or hanging out with friends.</h3>
+### What I like to build
 
-###
+- **Web applications** with a clean data model, a clear API and a UI people actually enjoy using
+- **Integrations** between systems, APIs and identity providers
+- **Tools and automation** that save time and remove manual work
+- **AI-assisted workflows**, using AI as a structured part of development with planning, review and testing
 
-<p align="left">👋 Hi, I'm Thomas from Denmark  <br>- 🔭 I’m working on various projects to sharpen my software development skills while studying Computer Science (Datamatiker) at Zealand (i will be done in January 2026, looking for a job for when i'm done!!).  <br>- 📚 I'm currently learning C#, React, and Unity  <br>- ⚡ In my free time I enjoy golfing, gaming, and spending time with friends</p>
+### How I work
 
-###
+- Plan first, then build
+- Small pull requests, code review and automated tests
+- Security and data protection from the start, not as an afterthought
 
-<h3 align="left">🛠 Language and tools</h3>
+### Tech stack
 
-###
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,laravel,vue,js,tailwind,postgres&perline=7" alt="PHP, Laravel, Vue, JavaScript, Tailwind CSS, PostgreSQL" />
+  </a>
+  <br />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,react,py,docker,linux,azure,git,github&perline=8" alt="C#, React, Python, Docker, Linux, Azure, Git, GitHub" />
+  </a>
+</p>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="unity logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" height="40" alt="ubuntu logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="40" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-</div>
+### Outside of work
 
-###
+Golf, gaming and time with friends.
