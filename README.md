@@ -19,13 +19,6 @@ Hi, I'm Thomas. I'm 25 and work as a developer. I studied Computer Science (Data
 
 I mostly work on web applications, both backend and frontend. Lately that has been a lot of Laravel and Vue with PostgreSQL, but I have also worked with C#, React and Python. I like the whole process, from figuring out what the users actually need to getting it running on a server.
 
-Some of the things I've worked on:
-
-- Web apps for internal use and for customers
-- Integrations with other systems, like Microsoft login and external APIs
-- Tools that automate deployments and other repetitive work
-- Using AI tools in my day-to-day development
-
 I like working in a team, getting feedback on my code through reviews, and learning new things along the way.
 
 In my free time I play golf, game and hang out with friends.
