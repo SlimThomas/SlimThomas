@@ -3,7 +3,7 @@
 </div>
 
 <h1 align="center">Thomas Mangor Nielsen</h1>
-<p align="center"><b>Software Developer · Denmark</b></p>
+<p align="center">Developer from Denmark</p>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/thomas-mangor-nielsen-4836982b1/" target="_blank">
@@ -15,34 +15,16 @@
 
 ### About me
 
-I'm a 25-year-old software developer, educated as a Datamatiker (AP Degree in Computer Science) from Zealand.
-I enjoy turning ideas into solid, maintainable software that solves real problems for the people using it, from the first sketch to production.
+Hi, I'm Thomas. I'm 25 and work as a developer. I studied Computer Science (Datamatiker) at Zealand.
 
-### What I like to build
+I mostly work on web applications, both backend and frontend, and lately a lot with Laravel and Vue.
 
-- **Web applications** with a clean data model, a clear API and a UI people actually enjoy using
-- **Integrations** between systems, APIs and identity providers
-- **Tools and automation** that save time and remove manual work
-- **AI-assisted workflows**, using AI as a structured part of development with planning, review and testing
+In my free time I play golf, game and hang out with friends.
 
-### How I work
-
-- Plan first, then build
-- Small pull requests, code review and automated tests
-- Security and data protection from the start, not as an afterthought
-
-### Tech stack
+### Tools I use
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,laravel,vue,js,tailwind,postgres&perline=7" alt="PHP, Laravel, Vue, JavaScript, Tailwind CSS, PostgreSQL" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=php,laravel,vue,js,tailwind,postgres&perline=7" alt="PHP, Laravel, Vue, JavaScript, Tailwind CSS, PostgreSQL" />
   <br />
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,react,py,docker,linux,azure,git,github&perline=8" alt="C#, React, Python, Docker, Linux, Azure, Git, GitHub" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=cs,react,py,docker,linux,azure,git,github&perline=8" alt="C#, React, Python, Docker, Linux, Azure, Git, GitHub" />
 </p>
-
-### Outside of work
-
-Golf, gaming and time with friends.
